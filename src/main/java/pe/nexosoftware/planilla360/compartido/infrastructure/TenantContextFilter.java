@@ -12,9 +12,8 @@ import pe.nexosoftware.planilla360.compartido.seguridad.UsuarioAutenticado;
 import pe.nexosoftware.planilla360.compartido.tenant.TenantContext;
 
 /**
- * Puebla el {@link TenantContext} con la empresa del JWT ya validado y lo limpia al terminar, para que
- * el hilo del servidor nunca arrastre la empresa de una petición anterior. También deja la empresa en el MDC de los
- * logs como {@code tenantId}.
+ * Puebla el {@link TenantContext} con la empresa del JWT ya validado y lo limpia al terminar la petición. También deja
+ * la empresa en el MDC de los logs como {@code tenantId}.
  */
 class TenantContextFilter extends OncePerRequestFilter {
 
@@ -32,7 +31,6 @@ class TenantContextFilter extends OncePerRequestFilter {
             chain.doFilter(request, response);
         } finally {
             TenantContext.limpiar();
-            MDC.remove("tenantId");
         }
     }
 }
