@@ -30,8 +30,8 @@ import pe.nexosoftware.planilla360.identidad.repository.RefreshTokenRepository;
 import pe.nexosoftware.planilla360.identidad.repository.UsuarioRepository;
 
 /**
- * Administración de usuarios. Un administrador de empresa solo ve y modifica usuarios de su empresa;
- * el administrador de la plataforma puede operar sobre cualquier empresa indicando su identificador.
+ * Administración de usuarios: listado, alta, edición, estado y restablecimiento de contraseña.
+ * El administrador de la plataforma puede operar sobre cualquier empresa indicando su identificador.
  */
 @Service
 @Transactional(readOnly = true)
@@ -68,7 +68,7 @@ public class UsuarioService implements IdentidadApi {
 
     public Pagina<UsuarioResponse> listar(UUID tenantIdFiltro, Pageable pageable) {
         UsuarioAutenticado actor = UsuarioAutenticado.requerido();
-        UUID tenant = actor.esAdminSaas() ? tenantIdFiltro : actor.tenantId();
+        UUID tenant = Optional.ofNullable(tenantIdFiltro).orElse(actor.tenantId());
         Page<Usuario> page = tenant == null ? usuarios.findAll(pageable) : usuarios.findByTenantId(tenant, pageable);
         return Pagina.de(page, mapper::aResponse);
     }
