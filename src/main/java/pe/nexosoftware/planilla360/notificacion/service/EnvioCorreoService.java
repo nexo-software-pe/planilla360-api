@@ -10,6 +10,7 @@ import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.jdbc.core.simple.JdbcClient;
+import org.springframework.mail.MailException;
 import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.mail.javamail.MimeMessageHelper;
 import org.springframework.stereotype.Service;
@@ -21,8 +22,8 @@ import pe.nexosoftware.planilla360.notificacion.mensajeria.CorreoBoleta;
 import pe.nexosoftware.planilla360.notificacion.plantilla.PlantillaCorreo;
 
 /**
- * Envía el aviso de boleta disponible. Si el envío falla lanza la excepción (el consumidor reintenta); si el
- * trabajador no tiene correo o los correos están apagados, lo registra y sigue (no hay nada que reintentar).
+ * Envía el aviso de boleta disponible y marca la boleta como enviada cuando el servidor de correo lo acepta. Si el
+ * trabajador no tiene correo o los correos están apagados, lo registra y sigue.
  */
 @Service
 public class EnvioCorreoService {
@@ -82,18 +83,31 @@ public class EnvioCorreoService {
                 "nombre", ficha.nombreCompleto(),
                 "documento", documento,
                 "periodo", aviso.periodo()));
+        String asunto = "Tu " + documento + " de " + aviso.periodo() + " está disponible";
+        entregar(enviador, componer(enviador, ficha.email(), asunto, html), aviso.boletaId());
+    }
+
+    private MimeMessage componer(JavaMailSender enviador, String destinatario, String asunto, String html) {
         try {
             MimeMessage mensaje = enviador.createMimeMessage();
             MimeMessageHelper ayudante = new MimeMessageHelper(mensaje, false, StandardCharsets.UTF_8.name());
             ayudante.setFrom(remitente);
-            ayudante.setTo(ficha.email());
-            ayudante.setSubject("Tu " + documento + " de " + aviso.periodo() + " está disponible");
+            ayudante.setTo(destinatario);
+            ayudante.setSubject(asunto);
             ayudante.setText(html, true);
-            enviador.send(mensaje);
+            return mensaje;
         } catch (MessagingException e) {
             throw new IllegalStateException("No se pudo armar el correo", e);
         }
-        boletas.marcarEnviada(aviso.boletaId());
+    }
+
+    private void entregar(JavaMailSender enviador, MimeMessage mensaje, UUID boletaId) {
+        try {
+            enviador.send(mensaje);
+            boletas.marcarEnviada(boletaId);
+        } catch (MailException e) {
+            LOG.warn("No se pudo enviar el aviso de la boleta {}", boletaId, e);
+        }
     }
 
     private Ficha leerFicha(UUID empleadoId) {
