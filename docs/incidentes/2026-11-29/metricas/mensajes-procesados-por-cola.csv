@@ -1,0 +1,5 @@
+hora_lima,serie,valor
+2026-11-29 03:31:15,"queue=boletas.generar result=success",4
+2026-11-29 03:33:00,"queue=boletas.generar result=success",24
+2026-11-29 03:31:15,"queue=notificaciones.correo result=success",4
+2026-11-29 03:33:00,"queue=notificaciones.correo result=success",16

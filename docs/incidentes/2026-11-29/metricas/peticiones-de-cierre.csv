@@ -1,0 +1,3 @@
+hora_lima,serie,valor
+2026-11-29 03:31:15,"status=200 uri=/api/v1/planillas/{id}/cerrar",1
+2026-11-29 03:33:00,"status=200 uri=/api/v1/planillas/{id}/cerrar",3

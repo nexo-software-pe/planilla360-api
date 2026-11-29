@@ -1,0 +1,5 @@
+hora_lima,serie,valor
+2026-11-29 03:30:30,"queue=boletas.generar vhost=/",0
+2026-11-29 03:30:30,"queue=boletas.generar.dlq vhost=/",0
+2026-11-29 03:30:30,"queue=notificaciones.correo vhost=/",0
+2026-11-29 03:30:30,"queue=notificaciones.correo.dlq vhost=/",0

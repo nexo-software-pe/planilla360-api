@@ -1,0 +1,140 @@
+[
+  {
+    "id": "01a22668-e795-7c17-bc0c-73720fbe9efb",
+    "tenantId": "22222222-2222-4222-8222-222222222222",
+    "entidad": "PLANILLA",
+    "entidadId": "8313105b-7090-41d3-a238-e6e91c235de7",
+    "accion": "CREAR",
+    "usuario": "sistema",
+    "instante": "2026-11-29T08:25:38.965756Z",
+    "antes": null,
+    "despues": {
+      "id": "8313105b-7090-41d3-a238-e6e91c235de7",
+      "tipo": "MENSUAL",
+      "estado": "BORRADOR",
+      "periodo": {
+        "valor": "2026-11"
+      },
+      "cerradaEn": null,
+      "totalNeto": {
+        "monto": 0
+      },
+      "totalEssalud": {
+        "monto": 0
+      },
+      "trabajadores": 0,
+      "totalIngresos": {
+        "monto": 0
+      },
+      "totalDescuentos": {
+        "monto": 0
+      }
+    }
+  },
+  {
+    "id": "01a2266d-8d5f-772f-9cf4-67a058bea92f",
+    "tenantId": "22222222-2222-4222-8222-222222222222",
+    "entidad": "PLANILLA",
+    "entidadId": "8313105b-7090-41d3-a238-e6e91c235de7",
+    "accion": "ACTUALIZAR",
+    "usuario": "rrhh@laespiga.ejemplo.pe",
+    "instante": "2026-11-29T08:30:43.550449Z",
+    "antes": {
+      "id": "8313105b-7090-41d3-a238-e6e91c235de7",
+      "tipo": "MENSUAL",
+      "estado": "BORRADOR",
+      "periodo": {
+        "valor": "2026-11"
+      },
+      "cerradaEn": null,
+      "totalNeto": {
+        "monto": 0
+      },
+      "totalEssalud": {
+        "monto": 0
+      },
+      "trabajadores": 0,
+      "totalIngresos": {
+        "monto": 0
+      },
+      "totalDescuentos": {
+        "monto": 0
+      }
+    },
+    "despues": {
+      "id": "8313105b-7090-41d3-a238-e6e91c235de7",
+      "tipo": "MENSUAL",
+      "estado": "CALCULADA",
+      "periodo": {
+        "valor": "2026-11"
+      },
+      "cerradaEn": null,
+      "totalNeto": {
+        "monto": 4976.55
+      },
+      "totalEssalud": {
+        "monto": 530.85
+      },
+      "trabajadores": 4,
+      "totalIngresos": {
+        "monto": 5898.35
+      },
+      "totalDescuentos": {
+        "monto": 921.8
+      }
+    }
+  },
+  {
+    "id": "01a2266d-ef3c-799c-b655-69612ee3a0c6",
+    "tenantId": "22222222-2222-4222-8222-222222222222",
+    "entidad": "PLANILLA",
+    "entidadId": "8313105b-7090-41d3-a238-e6e91c235de7",
+    "accion": "ACTUALIZAR",
+    "usuario": "rrhh@laespiga.ejemplo.pe",
+    "instante": "2026-11-29T08:31:08.604601Z",
+    "antes": {
+      "id": "8313105b-7090-41d3-a238-e6e91c235de7",
+      "tipo": "MENSUAL",
+      "estado": "CALCULADA",
+      "periodo": {
+        "valor": "2026-11"
+      },
+      "cerradaEn": null,
+      "totalNeto": {
+        "monto": 4976.55
+      },
+      "totalEssalud": {
+        "monto": 530.85
+      },
+      "trabajadores": 4,
+      "totalIngresos": {
+        "monto": 5898.35
+      },
+      "totalDescuentos": {
+        "monto": 921.8
+      }
+    },
+    "despues": {
+      "id": "8313105b-7090-41d3-a238-e6e91c235de7",
+      "tipo": "MENSUAL",
+      "estado": "CERRADA",
+      "periodo": {
+        "valor": "2026-11"
+      },
+      "cerradaEn": "2026-11-29T08:31:08.602602500Z",
+      "totalNeto": {
+        "monto": 4976.55
+      },
+      "totalEssalud": {
+        "monto": 530.85
+      },
+      "trabajadores": 4,
+      "totalIngresos": {
+        "monto": 5898.35
+      },
+      "totalDescuentos": {
+        "monto": 921.8
+      }
+    }
+  }
+]
