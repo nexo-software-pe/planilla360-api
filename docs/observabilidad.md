@@ -67,4 +67,4 @@ Para empezar de cero (borra métricas e historial de Grafana): `docker compose -
 
 ## Qué se dejó para después
 
-Trazas distribuidas con OpenTelemetry, alertas y un runbook (épica [J] del brief): cuando exista el microservicio de notificaciones.
+Trazas distribuidas con OpenTelemetry, alertas y un runbook (pendiente).
