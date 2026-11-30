@@ -1,0 +1,131 @@
+{
+  "planilla": {
+    "id": "a2d9b9ed-db96-4c24-9085-19f4ce3b7891",
+    "periodo": "2026-11",
+    "tipo": "MENSUAL",
+    "estado": "CERRADA",
+    "trabajadores": 10,
+    "totalIngresos": 23174.29,
+    "totalDescuentos": 3448.27,
+    "totalNeto": 19726.02,
+    "totalEssalud": 2085.69,
+    "cerradaEn": "2026-11-29T08:32:53.823806Z"
+  },
+  "estadoBoletas": {
+    "planillaId": "a2d9b9ed-db96-4c24-9085-19f4ce3b7891",
+    "estado": "COMPLETADA",
+    "total": 10,
+    "pendientes": 0,
+    "generadas": 0,
+    "enviadas": 10,
+    "fallidas": 0
+  },
+  "boletas": {
+    "contenido": [
+      {
+        "id": "01a2266f-8a39-7cc2-ae49-15c629fdf74a",
+        "planillaId": "a2d9b9ed-db96-4c24-9085-19f4ce3b7891",
+        "empleadoId": "dddddddd-0000-4000-8000-000000000002",
+        "periodo": "2026-11",
+        "tipo": "MENSUAL",
+        "estado": "ENVIADA",
+        "generadaEn": "2026-11-29T08:32:53.854892Z",
+        "enviadaEn": "2026-11-29T08:32:53.882406Z"
+      },
+      {
+        "id": "01a2266f-8a39-7cc2-b3d3-459e27011bec",
+        "planillaId": "a2d9b9ed-db96-4c24-9085-19f4ce3b7891",
+        "empleadoId": "dddddddd-0000-4000-8000-000000000004",
+        "periodo": "2026-11",
+        "tipo": "MENSUAL",
+        "estado": "ENVIADA",
+        "generadaEn": "2026-11-29T08:32:53.863408Z",
+        "enviadaEn": "2026-11-29T08:32:53.888446Z"
+      },
+      {
+        "id": "01a2266f-8a39-7cc4-8255-44878613a7c1",
+        "planillaId": "a2d9b9ed-db96-4c24-9085-19f4ce3b7891",
+        "empleadoId": "dddddddd-0000-4000-8000-00000000000a",
+        "periodo": "2026-11",
+        "tipo": "MENSUAL",
+        "estado": "ENVIADA",
+        "generadaEn": "2026-11-29T08:32:53.865409Z",
+        "enviadaEn": "2026-11-29T08:32:53.891724Z"
+      },
+      {
+        "id": "01a2266f-8a39-7cc3-aaf5-f2ee556bc0ce",
+        "planillaId": "a2d9b9ed-db96-4c24-9085-19f4ce3b7891",
+        "empleadoId": "dddddddd-0000-4000-8000-000000000001",
+        "periodo": "2026-11",
+        "tipo": "MENSUAL",
+        "estado": "ENVIADA",
+        "generadaEn": "2026-11-29T08:32:53.865409Z",
+        "enviadaEn": "2026-11-29T08:32:53.893897Z"
+      },
+      {
+        "id": "01a2266f-8a39-7cc4-95fb-6f110f39e9a8",
+        "planillaId": "a2d9b9ed-db96-4c24-9085-19f4ce3b7891",
+        "empleadoId": "dddddddd-0000-4000-8000-000000000003",
+        "periodo": "2026-11",
+        "tipo": "MENSUAL",
+        "estado": "ENVIADA",
+        "generadaEn": "2026-11-29T08:32:53.886860Z",
+        "enviadaEn": "2026-11-29T08:32:53.914726Z"
+      },
+      {
+        "id": "01a2266f-8a39-7cc4-961c-5a98e4a0cc11",
+        "planillaId": "a2d9b9ed-db96-4c24-9085-19f4ce3b7891",
+        "empleadoId": "dddddddd-0000-4000-8000-000000000005",
+        "periodo": "2026-11",
+        "tipo": "MENSUAL",
+        "estado": "ENVIADA",
+        "generadaEn": "2026-11-29T08:32:53.894436Z",
+        "enviadaEn": "2026-11-29T08:32:53.920118Z"
+      },
+      {
+        "id": "01a2266f-8a3a-7ce8-a9f7-3817386e2201",
+        "planillaId": "a2d9b9ed-db96-4c24-9085-19f4ce3b7891",
+        "empleadoId": "dddddddd-0000-4000-8000-000000000009",
+        "periodo": "2026-11",
+        "tipo": "MENSUAL",
+        "estado": "ENVIADA",
+        "generadaEn": "2026-11-29T08:32:53.893378Z",
+        "enviadaEn": "2026-11-29T08:32:53.923387Z"
+      },
+      {
+        "id": "01a2266f-8a39-7cc4-ad4f-074fdf7757f4",
+        "planillaId": "a2d9b9ed-db96-4c24-9085-19f4ce3b7891",
+        "empleadoId": "dddddddd-0000-4000-8000-000000000007",
+        "periodo": "2026-11",
+        "tipo": "MENSUAL",
+        "estado": "ENVIADA",
+        "generadaEn": "2026-11-29T08:32:53.894972Z",
+        "enviadaEn": "2026-11-29T08:32:53.926622Z"
+      },
+      {
+        "id": "01a2266f-8a3a-7ce9-98fb-6cac1961f7a4",
+        "planillaId": "a2d9b9ed-db96-4c24-9085-19f4ce3b7891",
+        "empleadoId": "dddddddd-0000-4000-8000-000000000008",
+        "periodo": "2026-11",
+        "tipo": "MENSUAL",
+        "estado": "ENVIADA",
+        "generadaEn": "2026-11-29T08:32:53.917903Z",
+        "enviadaEn": "2026-11-29T08:32:53.957988Z"
+      },
+      {
+        "id": "01a2266f-8a3a-7ce9-a380-0c3034b99512",
+        "planillaId": "a2d9b9ed-db96-4c24-9085-19f4ce3b7891",
+        "empleadoId": "dddddddd-0000-4000-8000-000000000006",
+        "periodo": "2026-11",
+        "tipo": "MENSUAL",
+        "estado": "ENVIADA",
+        "generadaEn": "2026-11-29T08:32:53.936763Z",
+        "enviadaEn": "2026-11-29T08:32:53.959671Z"
+      }
+    ],
+    "pagina": 0,
+    "tamano": 100,
+    "totalElementos": 10,
+    "totalPaginas": 1
+  }
+}
